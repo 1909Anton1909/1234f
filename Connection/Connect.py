@@ -1,7 +1,7 @@
 from peewee import *
 #функция подключения к БД
 def connect():
-    mysql_db = MySQLDatabase('RobulA86_libery',
+    mysql_db = MySQLDatabase('RobulA86_atelie',
                              user='RobulA86',
                              password='RobulA86',
                              host='10.11.13.115',

@@ -6,4 +6,4 @@ class Roles(Base):
 
 
 if __name__ == "__main__":
-    pass
+    connect().create_tables([Roles])

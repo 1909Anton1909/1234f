@@ -1,7 +1,7 @@
 from Models.Users import *
 from bcrypt import hashpw, gensalt, checkpw
 
-class UsersController:
+class UsersController2:
     ''' Контроллер управления пользователем в системе
     Предоставляет методы CRUD
     Attributes:

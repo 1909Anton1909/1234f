@@ -109,8 +109,9 @@ class UsersController:
 
 if __name__ == "__main__":
     # 1. ПРОВЕРКА РЕГИСТРАЦИИ
-    print(UsersController.registration('testuser', '123123', 1))
-    print(UsersController.registration('admin2', 'admin123', 2))
+    print(UsersController.registration('12', '12', 2))
+
+    # UsersController.unblock_user('1')
 
     # 2. ПРОВЕРКА АВТОРИЗАЦИИ
     # print(UsersController.auth('testuser', '123123'))
